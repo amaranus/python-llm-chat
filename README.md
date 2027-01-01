@@ -1,12 +1,12 @@
 # python-llm-chat
 
-<div align="center">
-![python llm chat app logo](python-llm-chat-logo.png)
+<p align="center"> 
+  <img src="python-llm-chat-logo.png" alt="python llm chat app logo" width="48">
+</p>
 
 Çalışan bir **OpenAI uyumlu** LLM sunucusuna (llama.cpp, LM Studio, vLLM, Ollama vb.) terminalden bağlanan
 küçük bir sohbet istemcisi. **Sadece Python standart kütüphanesi** kullanır; MCP (Model Context Protocol)
 sunucularına bağlanıp modelin araç çağırmasını (tool calling) destekler.
-</div>
 
 ## Özellikler
 
