@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mock": {
+      "type": "stdio",
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["scripts/mock_mcp_server.py"]
+    },
+    "ornek-http": {
+      "type": "http",
+      "url": "http://localhost:5577/mcp",
+      "headers": {
+        "x-api-key": "BURAYA-API-ANAHTARINIZI-YN"
+      }
+    }
+  }
+}
